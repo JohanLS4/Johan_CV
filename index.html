@@ -532,7 +532,7 @@
     <p class="stat-note" data-i18n="datalfa_stat_note">Note: Afkast og metrics er baseret på live-handlet performance (senest opdateret 30. November, 2026).</p>
     <div class="entry">
       <div class="entry-title" data-i18n="datalfa_signal_title">Signalkonstruktion</div>
-      <p data-i18n="datalfa_signal_desc">Rullende OLS-residualer mod equal weighted land og sektorindeks renses for systematisk eksponering. Idiosynkratisk momentum akkumuleres over en 12 måneders periode med 1 måneds skip for at undgå kortsigtede reversal effekter. Et volatilitetsbaseret crashfilter ekskluderer aktier i unormale volatilitetsregimer. Signalet er underbygget af Newey-West HAC-robuste standardfejl som korrigerer for heteroskedasticitet og seriel korrelation i residualerne.</p>
+      <p data-i18n="datalfa_signal_desc">Rullende OLS-residualer mod equal weighted land og sektorindeks renses for systematisk eksponering. Idiosynkratisk momentum akkumuleres over en 12 måneders periode med 1 måneds skip for at undgå kortsigtede reversal effekter. Et volatilitetsbaseret crashfilter ekskluderer aktier i volatilitetsregimer. Signalet er underbygget af Newey-West HAC-robuste standardfejl som korrigerer for heteroskedasticitet og seriel korrelation i residualerne.</p>
     </div>
 
     <div class="entry">
@@ -753,7 +753,7 @@ const translations = {
     stat_weeks: "Uger Live",
     stat_return: "Total Afkast",
     datalfa_signal_title: "Signalkonstruktion",
-    datalfa_signal_desc: "Rullende OLS-residualer mod equal weighted land og sektorindeks estimeres. Idiosynkratisk momentum akkumuleres over en 12 måneders periode med 1 måneds skip for at undgå kortsigtede reversal effekter. Et volatilitetsbaseret crashfilter ekskluderer aktier i unormale volatilitetsregimer. Signalet er underbygget af Newey-West HAC-robuste standardfejl som korrigerer for heteroskedasticitet og seriel korrelation i residualerne.",
+    datalfa_signal_desc: "Rullende OLS-residualer mod equal weighted land og sektorindeks estimeres. Idiosynkratisk momentum akkumuleres over en 12 måneders periode med 1 måneds skip for at undgå kortsigtede reversal effekter. Et volatilitetsbaseret crashfilter ekskluderer aktier i volatilitetsregimer. Signalet er underbygget af Newey-West HAC-robuste standardfejl som korrigerer for heteroskedasticitet og seriel korrelation i residualerne.",
     datalfa_regime_title: "Regime-overlay",
     datalfa_regime_desc: "Porteføljeeksponering skaleres via makroregime overlay der kombinerer tre indikatorer; Baltic Dry Index momentum, kreditspreadniveau og rentekurvens hældning, med en XGBoost timingmodel trænet på walk-forward krydsvalidering. Hvoraf den grundlæggende ide ved eksponering under 100%, bygger på at allokere resterende kapital til risikofrie aktiver.",
     datalfa_universe_title: "Univers & Eksekvering",
@@ -817,7 +817,7 @@ const translations = {
       stat_return: "Total Return",
       datalfa_stat_note: "Note: Returns and metrics are based on live-traded performance (last updated 30/11).",
       datalfa_signal_title: "Signal Construction",
-      datalfa_signal_desc: "Rolling OLS residuals against equal weighted country and sector indices are estimated. Idiosyncratic momentum is accumulated over a 12 month period with a 1 month skip to avoid short-term reversal effects. A volatility-based crash filter excludes stocks in abnormal volatility regimes. The signal is supported by Newey-West HAC-robust standard errors correcting for heteroskedasticity and serial correlation in residuals.",
+      datalfa_signal_desc: "Rolling OLS residuals against equal weighted country and sector indices are estimated. Idiosyncratic momentum is accumulated over a 12 month period with a 1 month skip to avoid short-term reversal effects. A volatility-based crash filter excludes stocks in volatility regimes. The signal is supported by Newey-West HAC-robust standard errors correcting for heteroskedasticity and serial correlation in residuals.",
       datalfa_regime_title: "Regime Overlay",
       datalfa_regime_desc: "Portfolio exposure is scaled via a macro regime overlay combining three business cycle indicators; Baltic Dry Index momentum, credit spread level, and yield curve slope, with an XGBoost timing model trained on walk-forward cross-validation. Exposure below 100% is allocated to risk-free assets.",
       datalfa_universe_title: "Universe & Execution",
